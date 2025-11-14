@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Physical Therapy | Columbia</title>
+    <meta name="description" content="Elite sports physical therapy in Columbia, MD. Performance-driven treatment for athletes of all levels.">
+    <style>
+
+        /* ---------------------------
+           GLOBAL STYLE
+        ----------------------------*/
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #ffffff;
+            color: #111;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        p {
+            font-size: 18px;
+            max-width: 800px;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 3px;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #444;
+        }
+
+        /* ---------------------------
+           HERO
+        ----------------------------*/
+        .hero {
+            height: 90vh;
+            background: url("https://images.unsplash.com/photo-1599050751750-5039e7c22149?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            color: #fff;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.55);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 650px;
+            z-index: 10;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        /* ---------------------------
+           GRID
+        ----------------------------*/
+        .grid {
+            display: grid;
+            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        }
+
+        .card {
+            background: #f5f5f5;
+            padding: 32px;
+            border-radius: 6px;
+            border-left: 6px solid #000;
+        }
+
+        .img-full {
+            width: 100%;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        /* ---------------------------
+           CONTACT
+        ----------------------------*/
+        .contact-box {
+            background: #f5f5f5;
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 600px;
+        }
+
+        .footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Elite Sports Physical Therapy</h1>
+            <p>Train harder. Recover smarter. Perform better. Columbia’s home for performance-driven injury rehab and athletic development.</p>
+            <a href="#contact" class="btn">Book an Evaluation</a>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section>
+        <h2>About Our Columbia Performance Center</h2>
+        <p>We train and treat athletes like athletes. Whether you're a pro, a student-athlete, or an active adult, our Columbia clinic delivers high-performance physical therapy designed to accelerate healing, sharpen movement, and elevate performance. Every program is built around precision biomechanics, targeted rehab, and elite-level strength progressions.</p>
+
+        <img class="img-full" src="https://images.unsplash.com/photo-1599050908145-af3c9b42bb4e?auto=format&fit=crop&w=1600&q=80">
+    </section>
+
+    <!-- WHY US -->
+    <section>
+        <h2>Why Athletes Choose Us</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Sports-Specific Rehab</h3>
+                <p>We tailor every treatment plan to match the demands of your sport — from explosive field sports to rotational power athletes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Performance-Driven Results</h3>
+                <p>Our goal isn't just recovery — it's returning you faster, stronger, and technically sharper than before the injury.</p>
+            </div>
+
+            <div class="card">
+                <h3>Movement Analysis</h3>
+                <p>Our therapists analyze movement patterns to identify breakdowns, prevent reinjury, and optimize performance output.</p>
+            </div>
+
+            <div class="card">
+                <h3>Strength & Conditioning</h3>
+                <p>We incorporate high-level strength progressions to build durability, speed, and on-field power.</p>
+            </div>
+        </div>
+
+        <img class="img-full" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1600&q=80">
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+        <h2>Our Services</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Injury Rehab</h3>
+                <p>ACL • Meniscus • Hamstring • Shoulder • Hip Labrum • Ankle Sprains • Tendon Injuries</p>
+            </div>
+
+            <div class="card">
+                <h3>Return-to-Play Programs</h3>
+                <p>Structured progression from early-stage recovery to high-velocity sport-specific movement.</p>
+            </div>
+
+            <div class="card">
+                <h3>Performance Training</h3>
+                <p>Speed mechanics, strength power output, change of direction, plyometrics, load tolerance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Manual Therapy</h3>
+                <p>Soft tissue work, joint mobilization, myofascial release, recovery treatment.</p>
+            </div>
+        </div>
+
+        <img class="img-full" src="https://images.unsplash.com/photo-1605296867304-67e676f13f1?auto=format&fit=crop&w=1600&q=80">
+    </section>
+
+    <!-- REVIEWS -->
+    <section>
+        <h2>What Athletes Say</h2>
+        <div class="grid">
+            <div class="card"><p>"Best rehab experience of my life. I returned to the field stronger than before my injury." — Anonymous</p></div>
+            <div class="card"><p>"The therapists understand sport movement at a level I’ve never seen. Game-changing." — Anonymous</p></div>
+            <div class="card"><p>"Explosive, detailed, and motivating. PT that actually feels like training." — Anonymous</p></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+            <p><strong>Address:</strong> Columbia, MD • Modern Athletic Performance Clinic</p>
+            <p><strong>Phone:</strong> (410) 555-0000</p>
+            <p><strong>Hours:</strong> Mon–Fri: 7am–7pm • Sat: 8am–1pm</p>
+        </div>
+
+        <img class="img-full" src="https://images.unsplash.com/photo-1599050907435-969719e86b12?auto=format&fit=crop&w=1600&q=80">
+    </section>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2025 Performance Physical Therapy Columbia — Train Hard. Recover Smart.
+    </div>
+
+</body>
+</html>
